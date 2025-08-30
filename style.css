@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: blanchedalmond;
+    position: relative;
+
+}
+
+#nav {
+    height: 80px;
+    width: 100%;
+    padding: 0 70px;
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    border: 2px solid black;
+    text-transform: capitalize;
+}
+
+#nav-part1 {
+    font-size: 40px;
+    font-weight: 600;
+    padding: 10px 70px;
+}
+
+#nav-part1 a {
+    text-decoration: none;
+    color: #000;
+}
+
+#nav-part2 {
+    position: relative;
+
+}
+
+#nav-part2 a {
+    margin-right: 40px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+
+}
+
+#container {
+    height: calc(100% - 80px);
+    width: 100%;
+    position: relative;
+    display: flex;
+}
+
+.left {
+    height: 100%;
+    width: 45%;
+    position: relative;
+    padding: 120px 100px;
+}
+
+.left h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.left p {
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+
+.left button {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 30px;
+
+    text-transform: uppercase;
+    border: 1px solid black;
+}
+
+.left button a {
+    text-decoration: none;
+    color: #000;
+}
+
+.right{
+    height: 100%;
+    width: 55%;
+    padding: 50px;
+    /* background-image: url(https://www.frontendpractice.com/project-collage.png); */
+    position: relative;
+}
+
+.right img{
+    
+}
